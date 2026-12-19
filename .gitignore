@@ -1,0 +1,14 @@
+# Ignore raw and processed datasets
+data/
+*.soft.gz
+*.txt.gz
+*.cel
+*.CEL
+*.csv
+*.tsv
+
+# Ignore Python & Jupyter cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
